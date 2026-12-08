@@ -11,7 +11,7 @@ workspace:
 
 package:
   name: integration-test
-  dependencies: ["aff", "effect", "maybe", "prelude", "spec", "spec-node"]
+  dependencies: ["aff", "effect", "maybe", "numbers", "prelude", "spec", "spec-node"]
   test:
     main: Test.Main
     dependencies: []
